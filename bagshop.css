@@ -1,0 +1,297 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    background-color:#000;
+    color:#d4af37;
+    font-family: 'Playfair Display', serif;
+}
+
+/* HEADER */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 60px;
+    background-color:#000;
+    border-bottom:1px solid #d4af37;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    letter-spacing:2px;
+    transition:0.4s;
+}
+
+.logo:hover{
+    color:white;
+    transform:scale(1.05);
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links section{
+    cursor:pointer;
+    position:relative;
+    transition:0.3s;
+}
+
+.nav-links section:hover{
+    color:white;
+}
+
+.nav-links section::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#d4af37;
+    bottom:-5px;
+    left:0;
+    transition:0.4s;
+}
+
+.nav-links section:hover::after{
+    width:100%;
+}
+
+.location{
+    display:flex;
+    gap:20px;
+    font-size:14px;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    animation:fadeIn 1.5s ease-in-out;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    color:white;
+}
+
+/* IMAGE */
+
+.hero-image{
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.hero-image img{
+    width:22%;
+    border:3px solid #d4af37;
+    box-shadow:0 0 30px #d4af37;
+    transition:0.5s;
+}
+
+.hero-image img:hover{
+    transform:scale(1.08);
+}
+
+/* BRAND INFO */
+
+.brand-info{
+    text-align:center;
+    padding:80px 20px;
+    animation:fadeUp 1.5s ease-in-out;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+
+}
+
+.brand-info h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.brand-info p{
+    font-size:20px;
+    color:white;
+    max-width:800px;
+    margin:auto;
+    line-height:1.6;
+}
+
+/* PRODUCTS */
+
+.products{
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+    padding:60px 40px;
+    gap:50px;
+}
+
+.product{
+    width:320px;
+    text-align:center;
+    padding:20px;
+    border:1px solid #d4af37;
+    transition:0.4s;
+    animation:fadeUp 1.5s ease-in-out;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+.product:hover{
+    transform:translateY(-15px);
+    box-shadow:0 0 25px #d4af37;
+}
+
+.product img{
+    width:100%;
+    transition:0.4s;
+}
+
+.product img:hover{
+    transform:scale(1.05);
+}
+
+.product p{
+    color:white;
+}
+
+.productsone{
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+    padding:60px 40px;
+    gap:50px;
+}
+
+.productone{
+    width:320px;
+    text-align:center;
+    padding:20px;
+    border:1px solid #d4af37;
+    transition:0.4s;
+    animation:fadeUp 1.5s ease-in-out;
+}
+
+.productone:hover{
+    transform:translateY(-15px);
+    box-shadow:0 0 25px #d4af37;
+}
+
+.productone img{
+    width:100%;
+    transition:0.4s;
+}
+
+.productone img:hover{
+    transform:scale(1.05);
+}
+
+.productone p{
+    color:white;
+}
+/* BUTTON */
+
+.buy-btn{
+    background:#d4af37;
+    color:black;
+    padding:10px 25px;
+    border:none;
+    margin-top:15px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.4s;
+}
+
+.buy-btn:hover{
+    background:white;
+    box-shadow:0 0 15px #d4af37;
+}
+
+/* CONTACT */
+
+.contact{
+    display:flex;
+    justify-content:space-evenly;
+    padding:50px;
+}
+
+.contact input{
+    width:300px;
+    height:35px;
+    background:black;
+    border:1px solid #d4af37;
+    color:white;
+}
+
+.message{
+    text-align:center;
+}
+
+.message input{
+    width:800px;
+    height:120px;
+    background:black;
+    border:1px solid #d4af37;
+    color:white;
+}
+
+.send-btn{
+    background:#d4af37;
+    color:black;
+    padding:12px 30px;
+    border:none;
+    margin:30px;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.send-btn:hover{
+    background:white;
+    box-shadow:0 0 20px #d4af37;
+}
+
+/* FOOTER */
+
+.footer{
+    border-top:1px solid #d4af37;
+    padding:50px;
+    text-align:center;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}

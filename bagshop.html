@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BAGHAVEN | Luxury Collection</title>
+    <link rel="stylesheet" href="bagshop.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">BAGHAVEN</div>
+
+    <nav class="nav-links">
+        <section>BACKPACKS</section>
+        <section>HANDBAGS</section>
+        <section>TRAVEL</section>
+        <section>COLLECTIONS</section>
+    </nav>
+
+    <div class="location">
+        <section>MADE IN INDIA</section>
+        <section>MUMBAI</section>
+    </div>
+</header>
+
+<div class="hero">
+    <h1>Luxury Redefined</h1>
+    <p>Premium Leather Collections | Since 2012</p>
+</div>
+
+<section class="hero-image">
+    <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/backpack/u/p/f/12-ashper-unisex-with-usb-port-and-rain-cover-14-w-097-laptop-original-imahhp7gnua9jhen.jpeg?q=70">
+</section>
+
+<section class="brand-info">
+    <h2>Elegance in Every Stitch</h2>
+    <p>
+        Discover handcrafted luxury bags designed for modern icons.
+        Premium leather, timeless design, and unmatched craftsmanship.
+        BAGHAVEN delivers sophistication with every detail.
+    </p>
+</section>
+
+<section class="products">
+    <div class="product">
+        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/backpack/l/s/1/-original-imahgtfxk89hsjsz.jpeg?q=70">
+        <h4>Royal Leather Backpack</h4>
+        <p>Crafted from premium Italian leather.</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="product">
+        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/backpack/m/y/z/-original-imahgusud76r755a.jpeg?q=70">
+        <h4>Signature Gold Handbag</h4>
+        <p>Luxury shoulder bag with gold accents.</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="product">
+        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/backpack/9/d/s/12-with-port-and-rain-cover-14-w-096-laptop-backpack-wrogn-40-22-original-imahhp7fvmwkmfpz.jpeg?q=70">
+        <h4>Elite Travel Duffel</h4>
+        <p>Luxury meets durability for travel.</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+</section>
+
+
+<section class="productsone">
+    <div class="productone">
+        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/backpack/p/h/g/-resized-2-original-imahfskm9u74jggz.jpeg?q=70">
+        <h4>Royal Leather Backpack</h4>
+        <p>Crafted from premium Italian leather.</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="productone">
+        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/backpack/b/b/l/15-backbencher-printed-school-backpack-for-boys-girls-casual-original-imahjqhwkrhjgghs.jpeg?q=70">
+        <h4>Signature Gold Handbag</h4>
+        <p>Luxury shoulder bag with gold accents.</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="productone">
+        <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/backpack/v/w/c/-original-imahfskjvrccdvsh.jpeg?q=70">
+        <h4>Elite Travel Duffel</h4>
+        <p>Luxury meets durability for travel.</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+</section>
+
+<section class="contact">
+    <div>
+        <label>Name</label><br>
+        <input type="text" placeholder="Enter your name">
+    </div>
+
+    <div>
+        <label>Email</label><br>
+        <input type="text" placeholder="Enter your email">
+    </div>
+</section>
+
+<section class="message">
+    <label>Message</label><br>
+    <input type="text">
+</section>
+
+<center>
+<button class="send-btn">SEND</button>
+</center>
+
+<footer class="footer">
+    <div class="footer-content">
+        <section>
+            <h3>Contact</h3>
+            support@baghaven.com <br>
+            +91 98765 43210
+        </section>
+
+        <section>
+            <h3>Collections</h3>
+            Backpacks <br>
+            Handbags <br>
+            Travel Bags
+        </section>
+    </div>
+</footer>
+
+<script>
+document.querySelector(".send-btn").addEventListener("click", function() {
+
+    let name = document.querySelector(".contact input[type='text']").value;
+    let email = document.querySelectorAll(".contact input[type='text']")[1].value;
+    let message = document.querySelector(".message input").value;
+
+    if(name === "" || email === "" || message === ""){
+        alert("Please fill all fields before submitting.");
+        return;
+    }
+
+    alert("✨ Thank you for contacting BAGHAVEN Luxury, " + name + "!");
+});
+
+let buyButtons = document.querySelectorAll(".buy-btn");
+
+buyButtons.forEach(function(button){
+    button.addEventListener("click", function(){
+        button.innerText = "✔ Added";
+        button.style.background = "white";
+        button.style.color = "black";
+
+        setTimeout(function(){
+            button.innerText = "Buy Now";
+            button.style.background = "#d4af37";
+            button.style.color = "black";
+        }, 2000);
+    });
+});
+
+document.querySelectorAll(".nav-links section").forEach(link => {
+    link.addEventListener("click", function(){
+        window.scrollTo({
+            top: document.body.scrollHeight,
+            behavior: "smooth"
+        });
+    });
+});
+ 
+
+document.querySelector(".send-btn").addEventListener("click", function() {
+    alert("Thank you for contacting BAGHAVEN Luxury!");
+});
+</script>
+
+</body>
+</html>
